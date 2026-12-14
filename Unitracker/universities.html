@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Universities | UniTrack</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>🎓 UniTrack</h2>
+        </div>
+
+        <nav>
+
+            <a href="index.html">
+                <span>📊</span> Dashboard
+            </a>
+
+            <a class="active" href="universities.html">
+                <span>🏛️</span> Universities
+            </a>
+
+            <a href="emails.html">
+                <span>📧</span> Emails
+            </a>
+
+            <a href="documents.html">
+                <span>📄</span> Documents
+            </a>
+
+            <a href="profile.html">
+                <span>👤</span> Profile
+            </a>
+
+        </nav>
+
+    </aside>
+
+
+
+    <main>
+
+        <header class="fade-in">
+
+            <h1>🏛️ Universities</h1>
+
+            <p>Manage all your university applications.</p>
+
+        </header>
+
+        <section class="toolbar slide-up">
+            <button id="addUniversityBtn" class="btn-primary">
+                <span>➕</span> Add University
+            </button>
+        </section>
+
+        <div class="search-box slide-up">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Search university...">
+
+        </div>
+
+        <div class="modal" id="modal">
+
+            <div class="modal-content">
+
+                <h2>✨ Add University</h2>
+
+                <input type="text" id="uniName" placeholder="University Name">
+
+                <input type="text" id="country" placeholder="Country">
+
+                <input type="text" id="major" placeholder="Major">
+
+                <input type="date" id="deadline">
+
+                <input
+                    type="email"
+                    id="admissionEmail"
+                    placeholder="Admission Email">
+
+                <input
+                    type="url"
+                    id="website"
+                    placeholder="University Website">
+
+                <select id="scholarship">
+
+                    <option value="None">
+                        No Scholarship
+                    </option>
+
+                    <option value="Full Funded">
+                        💚 Full Funded
+                    </option>
+
+                    <option value="Partial">
+                        🟡 Partial
+                    </option>
+
+                    <option value="Tuition Waiver">
+                        🟦 Tuition Waiver
+                    </option>
+
+                </select>
+
+                <select id="status">
+
+                    <option value="Researching">
+                        🔍 Researching
+                    </option>
+
+                    <option value="Email Sent">
+                        📧 Email Sent
+                    </option>
+
+                    <option value="Waiting Reply">
+                        ⏳ Waiting Reply
+                    </option>
+
+                    <option value="Applied">
+                        📄 Applied
+                    </option>
+
+                    <option value="Accepted">
+                        ✅ Accepted
+                    </option>
+
+                    <option value="Rejected">
+                        ❌ Rejected
+                    </option>
+
+                </select>
+
+                <label for="priority">Priority</label>
+
+                <select id="priority">
+
+                    <option value="Dream University">
+                        🌟 Dream University
+                    </option>
+
+                    <option value="Target University">
+                        🎯 Target University
+                    </option>
+
+                    <option value="Safety University">
+                        🛡️ Safety University
+                    </option>
+
+                </select>
+
+                <div class="documents">
+
+                    <h3>📎 Documents</h3>
+
+                    <label>
+                        <input type="checkbox" id="passport">
+                        Passport
+                    </label>
+
+                    <label>
+                        <input type="checkbox" id="transcript">
+                        Transcript
+                    </label>
+
+                    <label>
+                        <input type="checkbox" id="cv">
+                        CV
+                    </label>
+
+                    <label>
+                        <input type="checkbox" id="ielts">
+                        IELTS
+                    </label>
+
+                    <label>
+                        <input type="checkbox" id="diploma">
+                        Diploma
+                    </label>
+
+                </div>
+
+                <div class="modal-buttons">
+
+                    <button id="saveUniversity" class="btn-save">💾 Save</button>
+
+                    <button id="closeModal" class="btn-cancel">❌ Cancel</button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <section id="universityList"></section>
+         
+    </main>
+
+    <script src="JS/script.js"></script>
+
+</body>
+
+</html>
